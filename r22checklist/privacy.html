@@ -17,7 +17,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="effective">Effective date: 2026-12-26</p>
+<p class="effective">Effective date: 2026-12-29</p>
 
 <p>This privacy policy applies to the <strong>R22Checklist</strong> app (hereby referred to as "Application") for mobile devices and Apple Watch, created by <strong>ercanay ceran</strong> (hereby referred to as "Service Provider") as a freemium service. This service is intended for use "AS IS".</p>
 
@@ -29,7 +29,7 @@
   <li><strong>Instructor Mode.</strong> An on-device knowledge assessment tool presenting multiple-choice and procedure-ordering questions drawn from the Robinson R22 POH. All quiz data is stored locally. No quiz results, scores, or usage data are transmitted to external servers.</li>
   <li><strong>Flight Logging.</strong> Records engine-on and engine-off times to calculate flight duration. Log entries including destination, distance, bearing, wind conditions, and debrief information are stored locally on the user's device. Log entries may be exported as PDF or shared as plain text at the user's discretion using the device's standard sharing features.</li>
   <li><strong>Navigation Assistance.</strong> Uses the device's GPS to calculate bearing, distance, and estimated time en route to a user-defined destination. These calculations are made on the user's device. To show weather, air quality, nearby airports and navigation aids, place names, and maps, the Application sends location coordinates to the services listed below.</li>
-  <li><strong>Weather Information.</strong> Retrieves METAR and TAF reports from aviationweather.gov, which receives only the requested airport identifier or place name. Local and destination weather comes from Open-Meteo, and air quality data is requested through a secure Cloudflare proxy server operated by the Service Provider. These requests transmit location coordinates. Weather data is fetched on demand and is not stored beyond the current session.</li>
+  <li><strong>Weather Information.</strong> Retrieves METAR and TAF reports from aviationweather.gov, which receives the requested airport identifier, or the coordinates of a small area around your position or destination. Local and destination weather comes from Open-Meteo, and air quality data is requested through a secure Cloudflare proxy server operated by the Service Provider. These requests transmit location coordinates. Weather data is fetched on demand and is not stored beyond the current session.</li>
   <li><strong>Offline Maps.</strong> Downloads and stores map tile imagery locally to enable offline map display. Satellite imagery is sourced from NASA and ESRI tile services. When an internet connection is available, map label tiles may be fetched from Stadia Maps (stadiamaps.com) solely for display purposes. Tile requests show only which area of the map is being viewed.</li>
   <li><strong>Navigation Aid Database.</strong> Maintains a local database of airports, heliports, VORs, NDBs, and other navigation aids sourced from the OpenAIP aviation data service, refreshed per AIRAC cycle. Queries for this data go through the Service Provider's Cloudflare proxy and transmit only geographic coordinates, which can include your current position. No name or account is sent with them.</li>
   <li><strong>Crew Sync.</strong> Allows two pilots to share real-time checklist state, engine timer data, and flight details, including destination, distance, bearing, crew names, roles, licences, and debrief notes, over a direct peer-to-peer Bluetooth or local WiFi connection using Apple's Multipeer Connectivity framework. No data is routed through external servers. Data is transmitted only between the two participating devices during an active session and only with the explicit consent of both pilots.</li>
@@ -49,7 +49,7 @@
   <li><strong>Cloudflare (Service Provider proxy)</strong> — air quality, airport, and navigation aid data. Location coordinates are transmitted and can be kept in request logs for a limited time.</li>
   <li><strong>World Air Quality Index project</strong> — air quality data, requested by the proxy. Only rounded location coordinates are transmitted.</li>
   <li><strong>Open-Meteo</strong> — local and destination weather. Location coordinates are transmitted.</li>
-  <li><strong>aviationweather.gov</strong> — METAR and TAF reports. Only airport identifiers or place names are transmitted.</li>
+  <li><strong>aviationweather.gov</strong> — METAR and TAF reports. Airport identifiers, or the coordinates of a small area around your position or destination, are transmitted.</li>
   <li><strong>OpenStreetMap (Nominatim)</strong> — place search. Only the text you type is transmitted.</li>
   <li><strong>NASA and ESRI</strong> — satellite map tiles. Only the map area being viewed is transmitted.</li>
   <li><strong>OpenAIP</strong> — navigation aid data. Only geographic coordinates are transmitted.</li>
